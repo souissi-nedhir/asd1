@@ -1,0 +1,11 @@
+# Build artifacts & executables
+*.exe
+*.o
+*.obj
+*.out
+build/
+
+# IDE & OS files
+.vscode/
+.DS_Store
+Thumbs.db
